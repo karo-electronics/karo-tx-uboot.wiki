@@ -1,5 +1,11 @@
-U-Boot for Ka-Ro TXCOM modules. 
+# Booloader for TX COM - Das U-Boot
 
-For more infos refer to the U-Boot folder in the customer download area at
 
 [www.karo-electronics.com/tx-standard](https://www.karo-electronics.com/tx-standard.html)
+
+# Online Documentation
+
+Here you can also find basic documentation
+
+- PDF
+    * [TX6UL](TXUL_U-Boot.pdf)
