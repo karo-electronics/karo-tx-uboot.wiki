@@ -19,6 +19,7 @@ Here you can also find basic documentation:
     * [TX6Q(P)|DL|S](TX6_U-Boot.pdf)
 
 - README
-    * [README.KARO](https://www.github.com/karo-tx-uboot/doc/README.KARO)
-    * [README.KARO-TX6](https://www.github.com/karo-tx-uboot/doc/README.KARO-TX6) 
-    * [README.KARO-FDT](https://www.github.com/karo-tx-uboot/doc/README.KARO-FDT)
+    * [README.KARO](https://github.com/karo-electronics/karo-tx-uboot/blob/master/doc/README.KARO)
+    * [README.KARO-TX6](https://github.com/karo-electronics/karo-tx-uboot/blob/master/doc/README.KARO-TX6) 
+    * [README.KARO-FDT](https://github.com/karo-electronics/karo-tx-uboot/blob/master/doc/README.KARO-FDT)
+
