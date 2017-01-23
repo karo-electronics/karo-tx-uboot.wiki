@@ -7,7 +7,7 @@ manual, available here:
 
 
 * The TX Standard<br>
-  The TX Computer On Module Standard can be inspected here:
+  The TX Computer On Module Standard can be inspected here:<br>
   [www.karo-electronics.com/tx-standard](https://www.karo-electronics.com/tx-standard.html)
 
 # Documentation
@@ -18,7 +18,7 @@ Here you can also find basic documentation:
     * [TX6UL](TXUL_U-Boot.pdf)
     * [TX6Q(P)|DL|S](TX6_U-Boot.pdf)
 
----
-[Ka-Ro electronics GmbH](http://www.karo-electronics.de)
-
-Contact support: support@karo-electronics.de
+- README
+    * [README.KARO](karo-tx-uboot/doc/README.KARO)
+    * [README.KARO-TX6](karo-tx-uboot/doc/README.KARO-TX6) 
+    * [README.KARO-FDT](karo-tx-uboot/doc/README.KARO-FDT)
