@@ -7,7 +7,7 @@ The environment variable '**video_mode**' is evaluated for (pre-)defined values 
 * U-Boot attached display for logo or splash screen output
 * Linux Kernel command line for graphical output
 
-The device tree, provided as DTB (or in source i.e. *.dts files) by Ka‑Ro,
+The device tree, provided as DTB (or in source - i.e. `*.dts` files) by Ka‑Ro,
 have already defined values that can be viewed under U-Boot by the user using
 the following command:
 
@@ -15,7 +15,7 @@ the following command:
 fdt print display
 ```
 
-Setting **`video_mode`** to one (1) of the therein given values will activae the
+Setting **`video_mode`** to one (1) of the therein given values will activate the
 display and in turn show either the compiled-in logo or, if setup and enabled by
 the user, the splash image. Where the splash image will precedence over the
 build-in logo, if available.
@@ -36,28 +36,27 @@ Available displays:
 
 * RGB/LCD:
 
-    | video_mode<br>value |          Display           |   Resolution | Initials |
-    |:-------------------:|:---------------------------|:------------:|---------:|
-    | `ET0350`            | ET0350G0DH6 / ET0350G2DH6  | 480x272      | HVGA     |
-    | `ET0430`            | ET0430G0DH6 / ET0430G2DH6  | 480x272      | HVGA     |
-    | `ETQ570`            | ETQ570G0DH6 / ETQ570G2DH6  | 320x240      | QVGA     |
-    | `ETV570`            | ETV570G0DH6 / ETV570G2DH6  | 640x480      |  VGA     |
-    | `ET0500`            | ET0500G0DH6 / ET0500G2DH6  | 800x480      | WVGA     |
-    | `ET0700`            | ET0700G0DH6 / ET0700G2DH6  | 800x480      | WVGA     |
-    | `VGA`               | standard VGA configuration | 640x480      |  VGA     |
+    | video_mode<br>value |          Display           | Resolution | Initials |
+    |:-------------------:|:---------------------------|:----------:|---------:|
+    | `ET0350`            | ET0350G0DH6 / ET0350G2DH6  | 480x272    |    HVGA  |
+    | `ET0430`            | ET0430G0DH6 / ET0430G2DH6  | 480x272    |    HVGA  |
+    | `ETQ570`            | ETQ570G0DH6 / ETQ570G2DH6  | 320x240    |    QVGA  |
+    | `ETV570`            | ETV570G0DH6 / ETV570G2DH6  | 640x480    |     VGA  |
+    | `ET0500`            | ET0500G0DH6 / ET0500G2DH6  | 800x480    |    WVGA  |
+    | `ET0700`            | ET0700G0DH6 / ET0700G2DH6  | 800x480    |    WVGA  |
+    | `VGA`               | standard VGA configuration | 640x480    |     VGA  |
 
 * LVDS:
 
-    | video_mode<br>value |          Display           |   Resolution | Initials |
-    |:-------------------:|:---------------------------|:------------:|---------:|
-    | `hsd100pxn1`        | HSD100PXN1                 | 1024x768     |  XGA     |
+    | video_mode<br>value |          Display           | Resolution | Initials |
+    |:-------------------:|:---------------------------|:----------:|---------:|
+    | `hsd100pxn1`        | HSD100PXN1                 | 1024x768   |    XGA   |
 
 * COMTFT:
 
-    | video_mode<br>value |          Display           |   Resolution | Initials |
-    |:-------------------:|:---------------------------|:------------:|---------:|
-    | `COMTFT`            | ET070001DM6 (CoMTFT)       | 800x480      | WVGA     |
-
+    | video_mode<br>value |          Display           | Resolution | Initials |
+    |:-------------------:|:---------------------------|:----------:|---------:|
+    | `COMTFT`            | ET070001DM6 (CoMTFT)       | 800x480    |   WVGA   |
 
 ## Custom Displays
 
@@ -80,8 +79,8 @@ Requirements and restrictions for an active splash image:
 1. Image
     * File format: `BMP`
     * Color format:
-        - 32 bpp @ [`XRGB`](^xrgb),
-        <br>down to
+        - 32 bpp @ [`XRGB`](#xrgb),
+        <br>down to:
         - 8 bpp  @ indexed colors
     * Resolution scaled to display
         - no scaling supported
@@ -238,9 +237,9 @@ After concluding preparations a customized U-Boot can be compiled as described i
 
 
 Linux/TX6-Driver.pdf - Ch. 6
-U‑Boot/FDT-Quickreference.pdf' – Ch. 3 ff.
+U‑Boot/FDT-Quickreference.pdf – Ch. 3 ff.
 
 ---
 Footnotes & References
 
-[^xrgb]: Supported by [GIMP](https://www.gimp.org/)
+<a name="xrgb">1</a>: Supported by [GIMP](https://www.gimp.org/)
