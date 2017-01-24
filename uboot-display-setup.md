@@ -79,13 +79,17 @@ Requirements and restrictions for an active splash image:
 1. Image
     * File format: `BMP`
     * Color format:
-        - 32 bpp @ [`XRGB`](#xrgb),
-        <br>down to:
         - 8 bpp  @ indexed colors
+        <br>up to:
+        - 32 bpp @ [`XRGB`](#xrgb)<br>
+          (no ARGB support)
+          
     * Resolution scaled to display
         - no scaling supported
         - no scaling supported[<sup>2</sup>](#sdfootnote10sym)[<sup>3</sup>](#sdfootnote11sym)
+
     * Resolution maximum depends on the capabilities of TX COM.
+
     * Any unused space around the picture will be set to an all white background.
 
 2. TX COM
