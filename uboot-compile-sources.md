@@ -148,9 +148,9 @@ only use the most current version for your TX COM.
 
 ## Unpacking the source
 
-After setting up and preparing the Virtual Appliance, the user has extract the
-U‑Boot sources in appropriate directories, as explained in detail by the
-package's respective README.
+After setting up and preparing the Virtual Appliance, the user has to extract
+the U‑Boot sources into the appropriate directories, as explained in detail by
+the package's respective README.
 
 without object directory (default):
 
@@ -161,20 +161,41 @@ without object directory (default):
 with **object directory** (Ch. **6.5**) :
 
     mkdir u‑boot
-    mkdir build\_u‑boot\_tx\#\#
+    mkdir build_u‑boot_tx##
     cd u‑boot
     tar ‑xjf u‑boot‑src.tar.bz2
 
 
+## Get the source from a git repo
+
+with **object directory** (Ch. **6.5**) :
+
+* From github
+
+        mkdir u‑boot
+        mkdir build_u‑boot_tx##
+        cd u‑boot
+        git clone https://github.com/karo-electronics/karo-tx-uboot.git .
+
+* From Ka-ro electronics
+
+        mkdir u‑boot
+        mkdir build_u‑boot_tx##
+        cd u‑boot
+        git clone git://git.karo-electronics.de/karo-tx-uboot.git .
+
+
 ## Compiling U-Boot
 
-The commands following show generalized example to compile U‑Boot (optional
+The commands following show generalized example to compile U‑Boot (incl. optional
 **object directory**):
 
-    export ARCH=arm
-    export CROSS_COMPILE=arm‑[cpu_family]‑linux‑gnueabi‑
-    make tx##_config [O=../build_u‑boot_tx##]
-    make [O=../build_u‑boot_tx##]
+```console
+export ARCH=arm
+export CROSS_COMPILE=arm‑[cpu_family]‑linux‑gnueabi‑
+make tx##_config [O=../build_u‑boot_tx##]
+make [O=../build_u‑boot_tx##]
+```
 
 For the specific commands please refer to the U‑Boot '`README`' as supplied in
 the source, specific to the various TX COM. The ARMSDK VM offers some
