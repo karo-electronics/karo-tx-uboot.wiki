@@ -80,7 +80,8 @@ Requirements and restrictions for an active splash image:
 1. Image
     * File format: `BMP`
     * Color format:
-        - 32 bpp @ `XRGB`
+        - 32 bpp @ [`XRGB`](^xrgb),
+        <br>down to
         - 8 bpp  @ indexed colors
     * Resolution scaled to display
         - no scaling supported
@@ -238,3 +239,8 @@ After concluding preparations a customized U-Boot can be compiled as described i
 
 Linux/TX6-Driver.pdf - Ch. 6
 U‑Boot/FDT-Quickreference.pdf' – Ch. 3 ff.
+
+---
+Footnotes & References
+
+[^xrgb]: Supported by [GIMP](https://www.gimp.org/)
