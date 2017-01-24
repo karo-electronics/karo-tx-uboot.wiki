@@ -229,13 +229,13 @@ included in the make process.
 
 The valid files and directories for this are as follows:
 
-
-       [U-Boot_src/]tools/logos                                - directory for all the logo BMPs
-       [U-Boot_src/]board/karo/tx##                            - directory for each TX CoM
-       [U-Boot_src/]board/karo/tx##/config.mk                  - make config, replace the Ka-Ro defined
-                                                                 with the filename of the customized
-                                                                 logo in here.
-
+```console
+[U-Boot_src/]tools/logos                     - directory for all the logo BMP
+[U-Boot_src/]board/karo/tx##                 - directory for each TX COM
+[U-Boot_src/]board/karo/tx##/config.mk       - make config, replace the Ka-Ro defined
+                                               with the filename of the customized
+                                               logo in here.
+```
 
 After concluding preparations a customized U-Boot can be compiled as described in Ch. 6 (Building U-Boot).
 
@@ -246,4 +246,4 @@ U‑Boot/FDT-Quickreference.pdf – Ch. 3 ff.
 ---
 Footnotes & References
 
-<a name="xrgb">1</a>: Supported by [GIMP](https://www.gimp.org/)
+<a name="xrgb">1</a>: Supported by (e.g.) [GIMP](https://www.gimp.org/)
