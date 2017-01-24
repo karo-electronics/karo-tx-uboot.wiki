@@ -39,10 +39,12 @@ The commands following allow the user to compile U‑Boot (incl. optional
     export CROSS_COMPILE=arm‑cortexa9‑linux‑gnueabi‑
     make tx6?-????_config O=../build_u‑boot_tx6
     make
-    Where:
-    make tx6?-????_config O=../build_u‑boot_tx6
 
-becomes:
+Where:
+
+    tx6?-????_config
+
+becomes a value of "_*U-Boot def-config name*_":
 
 |   MACHINE   | TX Number |   U-Boot def-config name  |
 |:-----------:|:---------:|:-------------------------:|
@@ -68,17 +70,17 @@ becomes:
 |             | TXUL-0011 | *legacy*                  |
 
 
-The commands above, invoked correctly, will then create the U‑Boot binaries in the given **object directory**, defined by the option "O=..." (see Ch. **6.5**), an exemplary listing of the files created for the TX6 CoM include following:
+The commands above, invoked correctly, will then create the U‑Boot binaries in
+the given **object directory**, defined by the option "`O=...`" (see Ch. **6.5**),
+an exemplary listing of the files created for the TX6 CoM include following:
 
+```console
 u-boot
-
 u-boot.bin (the actual U-Boot binary)
-
 u-boot.lds
-
 u-boot.map
-
 u-boot.srec
+```
 
 ***Note:***
 *For the Ka‑Ro TX28 COM the* *'u-boot.bin'* *image file is named* *'u-boot.sb'*
@@ -87,13 +89,13 @@ u-boot.srec
 *The Ka‑Ro provided image files differ only by name, if compiled from unchanged
 source, i.e.* *u‑boot.bin* *=\>* *u‑boot-tx6q-1010.bin*
 
-The TX6 specific file 'u-boot.bin' can then be started via '**sbloader**' or
+The TX6 specific file '`u-boot.bin`' can then be started via '**`sbloader`**' or
 installed in flash for NAND-boot as described in Chapters **2.2** ff.
 
-# Building U-Boot
+## Building U-Boot
 
 With the following commands U-Boot can be build successfully with the same
-settings used for the respective release.
+settings used by Ka-Ro for the respective release.
 
 For further information about building U-Boot please also see:
 
@@ -102,8 +104,13 @@ For further information about building U-Boot please also see:
 [U-Boot_src/]doc/README.KARO-TX##
 ```
 
-in the 'u-boot-src.tar.bz2' or the
-general README file in '*U-Boot*' directory on the CD and above given Chapter
+or direct links:
+
+* [`README.KARO`](https://github.com/karo-electronics/karo-tx-uboot/blob/master/doc/README.KARO)
+* [`README.KARO-TX6`](https://github.com/karo-electronics/karo-tx-uboot/blob/master/doc/README.KARO-TX6) 
+
+in the '`u-boot-src.tar.bz2`' or the
+general `README` file in '*U-Boot*' directory on the CD and above given Chapter
 **5** **-** **Building U-Boot for TX6**.
 
 It is recommend to use a separate **object directory** (Ch. **6.5**) when
