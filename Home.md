@@ -1,4 +1,4 @@
-# Booloader for TX COM - Das U-Boot
+# Bootloader for TX COM - Das U-Boot
 
 Please be referred for a more extensive information about U-Boot to the online
 manual, available here:
